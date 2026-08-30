@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vas</string>
+    <string name="screen_subtitle">On-device speech input</string>
+    <string name="transcript_hint">Prompt transcript</string>
+    <string name="start_listening">Listen</string>
+    <string name="stop_listening">Stop</string>
+    <string name="clear_transcript">Clear</string>
+    <string name="copy_prompt">Copy prompt</string>
+    <string name="prompt_clip_label">Vas prompt</string>
+    <string name="prompt_copied">Prompt copied</string>
+
+    <string name="status_preparing">Preparing the speech model...</string>
+    <string name="status_downloading">Downloading speech model: %1$d%%</string>
+    <string name="status_ready">Ready. Speech recognition runs on this device.</string>
+    <string name="status_requesting_microphone">Waiting for microphone access...</string>
+    <string name="status_listening">Listening and transcribing locally...</string>
+    <string name="status_stopped">Stopped. You can edit or copy the prompt.</string>
+    <string name="status_model_error">Speech model setup failed: %1$s</string>
+    <string name="status_start_error">Could not start listening: %1$s</string>
+    <string name="status_microphone_error">Microphone error: %1$s</string>
+    <string name="unknown_error">Unknown error</string>
+</resources>

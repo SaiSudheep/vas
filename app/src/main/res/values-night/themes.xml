@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Vas" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#7EDDBF</item>
+        <item name="colorOnPrimary">#00382D</item>
+        <item name="colorPrimaryContainer">@color/vas_green_dark</item>
+        <item name="colorOnPrimaryContainer">#A6F2D6</item>
+        <item name="colorSecondary">#FFB4A5</item>
+        <item name="colorSurface">@color/vas_surface_dark</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/vas_surface_dark</item>
+        <item name="android:navigationBarColor">@color/vas_surface_dark</item>
+    </style>
+</resources>

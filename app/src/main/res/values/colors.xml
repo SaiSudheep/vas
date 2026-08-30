@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="vas_green">#006B57</color>
+    <color name="vas_green_dark">#004C3E</color>
+    <color name="vas_coral">#A23F2D</color>
+    <color name="vas_surface">#FAFCF9</color>
+    <color name="vas_surface_dark">#111412</color>
+    <color name="vas_status">#20A37A</color>
+</resources>
